@@ -8,7 +8,10 @@ Me interesa especialmente el desarrollo frontend con React y TypeScript, sin dej
 
 Actualmente combino el desarrollo de proyectos propios y para clientes con mi formación académica en programación.
 
-\
+<p align="center">
+  <img src="Gemini_Generated_Image_a275cc92d2427360.jpeg" width="100%" alt="Banner personal" />
+</p>
+
 
 
 ---
