@@ -1,132 +1,131 @@
-<h1 align="center">Hola, soy Lautaro Emilio Lotoski 👋</h1>
-<h3 align="center">Desarrollador Fullstack | React | TypeScript | Next.js | Node.js | Express Construyendo aplicaciones web modernas</h3>
+# ¡Hola! Soy Lautaro Emilio Lotoski 👋
 
-<p align="center">
-Apasionado por crear aplicaciones web intuitivas, escalables y con una gran experiencia de usuario.
-</p>
+### Full Stack Developer | React · TypeScript · Node.js
 
----
+Desarrollador Full Stack enfocado en construir aplicaciones web funcionales, escalables y orientadas a resolver problemas reales.
 
-## 🧑‍💻 Sobre mí
+Me interesa especialmente el desarrollo frontend con React y TypeScript, sin dejar de lado el diseño de APIs, el modelado de datos y la arquitectura backend.
 
-💡 Desarrollador frontend enfocado en la creación de aplicaciones web modernas y escalables.
-⚛️ Experiencia trabajando con **React, TypeScript y manejo de estado**.
-🚀 Actualmente ampliando mis conocimientos en **Next.js, integraciones backend y arquitectura de aplicaciones**.
-🎯 Me interesa especialmente el **diseño de interfaces limpias, rendimiento y experiencia de usuario**.
+Actualmente combino el desarrollo de proyectos propios y para clientes con mi formación académica en programación.
 
-📫 Contacto: **[lautilotoski@gmail.com](mailto:lautilotoski@gmail.com)**
-🔗 LinkedIn:
-https://www.linkedin.com/in/lautaro-lotoski/
+\
+
 
 ---
 
-## 🚀 Tecnologías
+## 👨‍💻 Sobre mí
+
+- 🎓 **Egresado de Soy Henry:** formación Full Stack de más de 800 horas.
+- 📚 **Estudiante de UTN FR Avellaneda:** Tecnicatura Universitaria en Programación.
+- 💻 Desarrollo aplicaciones web completas, desde interfaces de usuario hasta servicios backend y bases de datos.
+- 🚀 Actualmente trabajo en proyectos propios y soluciones de software para clientes.
+- 🎯 Interesado en oportunidades como **Junior React Developer / Full Stack Developer**.
+
+Me gusta entender los problemas antes de programar, diseñar soluciones y transformar ideas en productos funcionales.
+
+---
+
+## 🛠️ Stack tecnológico
 
 ### Frontend
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge\&logo=typescript)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge\&logo=redux)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge\&logo=tailwind-css)
 
-### Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge\&logo=express)
-
-### Bases de datos y ORM
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
-![TypeORM](https://img.shields.io/badge/TypeORM-E83524?style=for-the-badge&logo=typeorm)
-![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=sequelize)
-
-### Herramientas
-<p align="center">
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
-![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code)
-![Thunder Client](https://img.shields.io/badge/Thunder_Client-5C2D91?style=for-the-badge)
-
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,vite,tailwind" />
 </p>
+
+
+
+\
+
+
+### Backend & Databases
+
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,sequelize,prisma" />
+</p>
+
+\
+
+
+### Tools & Others
+
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode,postman" />
+</p>
+
+
+\
+
+
+**También trabajo con:** Zod · Swagger · REST APIs · Mercado Pago · Cloudinary · Dokploy · Thunder Client.
+
 ---
 
-## 🌟 Proyectos Destacados
-
-### 🧙‍♂️ The Three Broomsticks
-
-Aplicación web para la gestión de un restaurante inspirada en el universo de Harry Potter.
-
-Funcionalidades:
-
-* Pedidos online
-* Reservas de mesa
-* Sistema de pagos
-* Gestión de roles (cliente, empleado y administrador)
-
-**Tecnologías:** React, Redux, Node.js, PostgreSQL
-
-🔗 Repositorio
-https://github.com/LELautaroEmilioLotoski/PF-Henry-front
-
----
+## 🚀 Proyectos destacados
 
 ### 💎 Joyas Marenka
 
-Plataforma de e-commerce para la gestión y venta de joyas.
+**E-commerce y sistema de gestión comercial para un cliente.**
 
-Funcionalidades:
+Aplicación Full Stack que permite gestionar productos, inventario, precios y ventas mediante un panel administrativo.
 
-* Gestión de productos
-* Panel administrativo
-* Sistema de inventario y precios
+Entre sus funcionalidades se encuentran la gestión de usuarios y roles, administración de productos, actualización masiva de precios mediante porcentajes e integración de medios de pago.
 
-**Tecnologías:** React, Node.js, Sequelize
+**Tecnologías:** React · TypeScript · Node.js · Express · Sequelize · PostgreSQL · Mercado Pago · Cloudinary.
+
+### 🏢 Pymexis
+
+**Plataforma ERP SaaS para pequeñas y medianas empresas.** *(En desarrollo)*
+
+Proyecto personal orientado a centralizar la gestión empresarial mediante una plataforma multiempresa, con usuarios, membresías, roles y administración de productos.
+
+El objetivo es construir una solución modular que permita a los negocios gestionar sus operaciones y tomar decisiones a partir de sus datos.
+
+**Tecnologías:** Node.js · Express · TypeScript · PostgreSQL · TypeORM · Swagger.
+
+### 💸 SplitEasy
+
+**Aplicación web para gestionar gastos compartidos.** *(En desarrollo)*
+
+Proyecto Full Stack que busca simplificar la administración de gastos grupales, permitiendo registrar pagos, distribuir importes entre participantes y consultar quién debe pagar o cuánto dinero tiene pendiente.
+
+**Tecnologías:** React · Vite · TypeScript · Tailwind CSS · Node.js · Express · TypeORM · PostgreSQL · Zod.
+
+### 🧙 The Three Broomsticks
+
+**Sistema de gestión de restaurante.**
+
+Aplicación desarrollada como proyecto académico, inspirada en el universo de Harry Potter. Incluye funcionalidades de pedidos online, reservas, pagos y administración mediante roles de usuario.
+
+**Tecnologías:** React · Redux · Node.js · PostgreSQL.
+
+🔗 [Ver repositorio](https://github.com/LELautaroEmilioLotoski/PF-Henry-front)
 
 ---
 
-### 📅 ReserviApp
-
-Sistema de gestión de turnos para consultorios y negocios.
-
-Funcionalidades:
-
-* Registro e inicio de sesión de usuarios
-* Reserva de turnos
-* Cancelación de turnos
-
-**Tecnologías:** Next.js, TypeScript, PostgreSQL
-
----
-
-## 📊 Estadísticas de GitHub
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LELautaroEmilioLotoski&show_icons=true&theme=radical" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=LELautaroEmilioLotoski&theme=radical" width="48%" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=LELautaroEmilioLotoski&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LELautaroEmilioLotoski&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 ---
 
-## 🎯 Objetivos 2026
+## 🎯 Actualmente
 
-* Crear y lanzar **productos SaaS**
-* Mejorar mis conocimientos en **arquitectura de aplicaciones**
-* Contribuir a **proyectos open source**
-* Profundizar en **Next.js y desarrollo fullstack**
-
----
-
-## 🤝 Conectemos
-
-💼 LinkedIn
-https://www.linkedin.com/in/lautaro-lotoski-9b2275279/
-
-📧 Email
-**[lautilotoski@gmail.com](mailto:lautilotoski@gmail.com)**
+- Profundizando mis conocimientos en React, TypeScript y desarrollo Full Stack.
+- Mejorando mis habilidades de arquitectura y diseño de aplicaciones.
+- Construyendo productos propios con visión SaaS.
+- Buscando nuevos desafíos profesionales dentro de equipos de desarrollo.
 
 ---
 
-⭐ Si te gusta mi trabajo, ¡no dudes en darle una estrella a mis repositorios!
+<p align="center">
+  <i>Transformando ideas en soluciones de software.</i>
+  <br/>
+  ⭐ ¡Gracias por visitar mi perfil!
+</p>
